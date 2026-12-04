@@ -1,3 +1,5 @@
 ---
-title: Welcome to my blog!
+title: Mój blog
 ---
+#Blog
+jamniki są super
